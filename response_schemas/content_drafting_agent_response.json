@@ -1,0 +1,53 @@
+{
+  "agent_name": "Content Drafting Agent",
+  "agent_id": "699a338e8a81cf15f59e0446",
+  "description": "Synthesizes all gathered context into platform-specific social media post drafts and campaign ideas, maintaining brand voice consistency.",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "drafts": [
+        {
+          "platform": "string",
+          "text": "string",
+          "character_count": "number",
+          "hashtags": ["string"],
+          "context_sources": ["string"]
+        }
+      ],
+      "campaign_ideas": [
+        {
+          "title": "string",
+          "description": "string",
+          "channels": ["string"],
+          "key_messages": ["string"],
+          "timeline": "string"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "drafts": [
+        {
+          "platform": "sample string",
+          "text": "sample string",
+          "character_count": 0,
+          "hashtags": ["sample string"],
+          "context_sources": ["sample string"]
+        }
+      ],
+      "campaign_ideas": [
+        {
+          "title": "sample string",
+          "description": "sample string",
+          "channels": ["sample string"],
+          "key_messages": ["sample string"],
+          "timeline": "sample string"
+        }
+      ]
+    }
+  }
+}

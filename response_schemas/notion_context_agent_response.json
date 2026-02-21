@@ -1,0 +1,35 @@
+{
+  "agent_name": "Notion Context Agent",
+  "agent_id": "699a33b62248bbbc86582a83",
+  "description": "Searches Notion pages and databases for brand guidelines, campaign briefs, content calendars, and strategic docs to ground content in brand voice.",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "brand_guidelines": ["string"],
+      "campaign_context": "string",
+      "content_strategy": "string",
+      "reference_docs": [
+        {
+          "title": "string",
+          "summary": "string"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "brand_guidelines": ["sample string"],
+      "campaign_context": "sample string",
+      "content_strategy": "sample string",
+      "reference_docs": [
+        {
+          "title": "sample string",
+          "summary": "sample string"
+        }
+      ]
+    }
+  }
+}

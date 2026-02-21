@@ -1,0 +1,37 @@
+{
+  "agent_name": "Tone Optimizer Agent",
+  "agent_id": "699a33da2e5953640779a3aa",
+  "description": "Refines and optimizes selected draft content for specific platform tone (LinkedIn professional, Twitter concise, Instagram casual), adjusting language, length, and style while preserving brand voice.",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "original_text": "string",
+      "optimized_text": "string",
+      "platform": "string",
+      "changes_made": [
+        "string"
+      ],
+      "tone_score": "number",
+      "suggestions": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "original_text": "sample string",
+      "optimized_text": "sample string",
+      "platform": "sample string",
+      "changes_made": [
+        "sample string"
+      ],
+      "tone_score": 0,
+      "suggestions": [
+        "sample string"
+      ]
+    }
+  }
+}

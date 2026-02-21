@@ -1,0 +1,58 @@
+{
+  "agents": {
+    "gmail_context_agent": {
+      "agent_id": "699a33b530701b2ab68f9b7b",
+      "type": "sub-agent",
+      "name": "Gmail Context Agent",
+      "tools": ["GMAIL_FETCH_EMAILS", "GMAIL_FETCH_MESSAGE_BY_THREAD_ID"],
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "github_context_agent": {
+      "agent_id": "699a33b65c51ba0c6ba1b1d3",
+      "type": "sub-agent",
+      "name": "GitHub Context Agent",
+      "tools": ["GITHUB_ACTIVITY_LIST_REPO_S_STARRED_BY_AUTHENTICATED_USER"],
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "notion_context_agent": {
+      "agent_id": "699a33b62248bbbc86582a83",
+      "type": "sub-agent",
+      "name": "Notion Context Agent",
+      "tools": ["NOTION_SEARCH_NOTION_PAGE", "NOTION_FETCH_DATA", "NOTION_QUERY_DATABASE"],
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "content_drafting_agent": {
+      "agent_id": "699a338e8a81cf15f59e0446",
+      "type": "sub-agent",
+      "name": "Content Drafting Agent",
+      "tools": [],
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "content_orchestrator_manager": {
+      "agent_id": "699a33da22d14f71e72924be",
+      "type": "manager",
+      "name": "Content Orchestrator Manager",
+      "tools": [],
+      "managed_agents": [
+        "699a33b530701b2ab68f9b7b",
+        "699a33b65c51ba0c6ba1b1d3",
+        "699a33b62248bbbc86582a83",
+        "699a338e8a81cf15f59e0446"
+      ],
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "tone_optimizer_agent": {
+      "agent_id": "699a33da2e5953640779a3aa",
+      "type": "independent",
+      "name": "Tone Optimizer Agent",
+      "tools": [],
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  }
+}

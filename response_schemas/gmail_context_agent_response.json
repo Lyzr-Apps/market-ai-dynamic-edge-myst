@@ -1,0 +1,37 @@
+{
+  "agent_name": "Gmail Context Agent",
+  "agent_id": "699a33b530701b2ab68f9b7b",
+  "description": "Fetches recent email threads relevant to the specified topic/campaign to extract messaging context, client conversations, and sales signals.",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "email_summaries": [
+        {
+          "subject": "string",
+          "summary": "string",
+          "key_points": ["string"]
+        }
+      ],
+      "key_themes": ["string"],
+      "sales_signals": ["string"],
+      "messaging_context": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "email_summaries": [
+        {
+          "subject": "sample string",
+          "summary": "sample string",
+          "key_points": ["sample string"]
+        }
+      ],
+      "key_themes": ["sample string"],
+      "sales_signals": ["sample string"],
+      "messaging_context": "sample string"
+    }
+  }
+}

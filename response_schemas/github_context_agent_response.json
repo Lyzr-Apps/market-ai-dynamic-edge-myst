@@ -1,0 +1,47 @@
+{
+  "agent_name": "GitHub Context Agent",
+  "agent_id": "699a33b65c51ba0c6ba1b1d3",
+  "description": "Retrieves repository activity, recent commits, releases, and issue discussions to provide product/technical context for content.",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "repo_highlights": [
+        {
+          "name": "string",
+          "description": "string",
+          "activity": "string"
+        }
+      ],
+      "recent_releases": [
+        {
+          "version": "string",
+          "highlights": "string"
+        }
+      ],
+      "feature_updates": ["string"],
+      "technical_context": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "repo_highlights": [
+        {
+          "name": "sample string",
+          "description": "sample string",
+          "activity": "sample string"
+        }
+      ],
+      "recent_releases": [
+        {
+          "version": "sample string",
+          "highlights": "sample string"
+        }
+      ],
+      "feature_updates": ["sample string"],
+      "technical_context": "sample string"
+    }
+  }
+}

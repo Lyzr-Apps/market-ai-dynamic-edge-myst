@@ -1,0 +1,79 @@
+{
+  "agent_name": "Content Orchestrator Manager",
+  "agent_id": "699a33da22d14f71e72924be",
+  "description": "Coordinates context gathering from Gmail, GitHub, and Notion, then routes to Content Drafting Agent. Aggregates final drafts and campaign ideas for user review.",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "drafts": [
+        {
+          "platform": "string",
+          "text": "string",
+          "character_count": "number",
+          "hashtags": [
+            "string"
+          ],
+          "context_sources": [
+            "string"
+          ]
+        }
+      ],
+      "campaign_ideas": [
+        {
+          "title": "string",
+          "description": "string",
+          "channels": [
+            "string"
+          ],
+          "key_messages": [
+            "string"
+          ],
+          "timeline": "string"
+        }
+      ],
+      "context_summary": {
+        "gmail_context": "string",
+        "github_context": "string",
+        "notion_context": "string"
+      }
+    }
+  },
+  "example_response": {
+    "result": {
+      "drafts": [
+        {
+          "platform": "sample string",
+          "text": "sample string",
+          "character_count": 0,
+          "hashtags": [
+            "sample string"
+          ],
+          "context_sources": [
+            "sample string"
+          ]
+        }
+      ],
+      "campaign_ideas": [
+        {
+          "title": "sample string",
+          "description": "sample string",
+          "channels": [
+            "sample string"
+          ],
+          "key_messages": [
+            "sample string"
+          ],
+          "timeline": "sample string"
+        }
+      ],
+      "context_summary": {
+        "gmail_context": "sample string",
+        "github_context": "sample string",
+        "notion_context": "sample string"
+      }
+    }
+  }
+}
